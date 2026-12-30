@@ -1,5 +1,5 @@
 > This is my fork of [Voulk/QuestionablyEpic](https://github.com/Voulk/QuestionablyEpic).
-> My role: developer. My contribution: [PLACEHOLDER — not yet told to this worker: what did you add, fix or change in this fork?]
+> My role: developer. My contribution: crafted item fixes, configurable gems and enchants, and absolute HPS reporting, in four open pull requests to the original project.
 
 # QE Live Documentation
 
